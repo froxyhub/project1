@@ -1,5 +1,9 @@
 # Adım Adım
 
+**👉 Siteyi aç: https://froxyhub.github.io/project1/**
+
+Kurulum gerekmez, linke tıklayınca tarayıcıda (telefonda da) açılır.
+
 Öğrenme güçlüğü (disleksi, diskalkuli) yaşayan çocuklar için kişiselleştirilmiş öğrenme uygulaması — hackathon prototipi.
 
 - Ad + yaşa göre arayüz (çocuk / sade)
